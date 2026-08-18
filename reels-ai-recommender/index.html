@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX REELS // LN4 RACING TELEMETRY AI RECOMMENDATION AGENT</title>
+  <meta name="description" content="High-performance AI recommendation agent analyzing student Reels interactions, decoding latent engineering intent, defeating keyword traps, and accelerating career learning.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
+</head>
+<body>
+
+  <!-- Kinetic Racing Ticker -->
+  <div class="racing-ticker-wrap" aria-hidden="true">
+    <div class="racing-ticker-track">
+      <div class="racing-ticker-item">// APEX REELS AI <span class="dot"></span> PIT-WALL TELEMETRY ACTIVE <span class="dot"></span> SECTOR 1: 98% INTENT CONVERGENCE <span class="dot"></span> 0.00s HYPE PENALTY <span class="dot"></span> BUILT-IN TRAP SECTOR: SOLVED <span class="dot"></span> HIGH-YIELD ENGINEERING CURRICULUM <span class="dot"></span></div>
+      <div class="racing-ticker-item">// APEX REELS AI <span class="dot"></span> PIT-WALL TELEMETRY ACTIVE <span class="dot"></span> SECTOR 1: 98% INTENT CONVERGENCE <span class="dot"></span> 0.00s HYPE PENALTY <span class="dot"></span> BUILT-IN TRAP SECTOR: SOLVED <span class="dot"></span> HIGH-YIELD ENGINEERING CURRICULUM <span class="dot"></span></div>
+    </div>
+  </div>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo-group">
+        <div class="racing-logo-box" id="app-logo-badge">LN // 04</div>
+        <div>
+          <h1 class="brand-racing-title">APEX<span class="lime-txt">REELS</span> AI</h1>
+          <p class="brand-racing-subtitle">High-Performance Intent Engine // Telemetry HUD</p>
+        </div>
+      </div>
+
+      <!-- Live Pit-Wall Telemetry Status -->
+      <div class="header-telemetry" id="header-telemetry-group">
+        <div class="telemetry-chip">
+          <span class="telemetry-dot active"></span>
+          <span>INTENT: <strong>DEEP SEMANTIC</strong></span>
+        </div>
+        <div class="telemetry-chip">
+          <span class="telemetry-dot active" style="background-color: var(--color-cyan); box-shadow: 0 0 10px var(--color-cyan);"></span>
+          <span>ANTI-HYPE: <strong>0% CLICKBAIT</strong></span>
+        </div>
+        <div class="telemetry-chip">
+          <span class="telemetry-dot active" style="background-color: var(--color-papaya); box-shadow: 0 0 10px var(--color-papaya);"></span>
+          <span>TRAP SHIELD: <strong>ARMED</strong></span>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="btn btn-secondary btn-sm" id="btn-theme-toggle" title="Toggle Light/Dark Theme">
+          <span id="theme-icon">🌙</span> THEME
+        </button>
+        <button class="btn btn-primary btn-sm" id="btn-open-sandbox">
+          <span>⚡</span> SANDBOX
+        </button>
+        <button class="btn btn-accent btn-sm" id="btn-open-benchmark">
+          <span>🏁</span> MATRIX
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary Racing Navigation Tabs -->
+  <nav class="nav-tab-bar" aria-label="Race Scenarios">
+    <div class="nav-tab-container" id="scenario-tabs-container">
+      <button class="nav-tab active" data-view="feed-mode" id="tab-feed-view">
+        <span>🏎️</span> COCKPIT FEED PLAYER
+      </button>
+      <button class="nav-tab" data-view="trap-benchmark" id="tab-trap-benchmark">
+        <span>🪤</span> 4-REEL TRAP BENCHMARK
+      </button>
+      <button class="nav-tab" data-view="all-reels" id="tab-all-reels">
+        <span>📊</span> 8 INPUT TELEMETRY SUITE
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Application Grid -->
+  <main class="app-main">
+    <div class="app-grid">
+
+      <!-- ====================================================================
+           Column 1: Pit-Wall Reel Simulator & Engagement Controls
+           ==================================================================== -->
+      <section class="column-section" id="reel-feed-column" aria-label="Reels Feed Simulator">
+        
+        <!-- Reel Selection Pills -->
+        <div class="card" id="reel-picker-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">01</span> CURRENT INPUT STINT</h2>
+            <span class="telemetry-chip" id="reel-index-indicator">LAP 1 OF 8</span>
+          </div>
+          <div class="card-body" style="padding-bottom: 0.5rem;">
+            <div class="reel-selector-strip" id="reel-pills-strip" role="tablist">
+              <!-- Dynamically populated reel pill buttons -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Mockup Screen -->
+        <div class="phone-mockup" id="phone-mockup">
+          <canvas class="reel-graphic-canvas" id="reel-canvas"></canvas>
+          <div class="reel-visual-backdrop"></div>
+
+          <div class="phone-screen" id="phone-screen-content">
+            
+            <!-- Reel Top Header -->
+            <div class="reel-top-bar">
+              <span class="reel-tag-badge" id="reel-category-pill">MEME // SATIRE</span>
+              <div class="live-pulse-badge">
+                <span class="telemetry-dot" style="background-color: var(--color-rose); box-shadow: 0 0 8px var(--color-rose);"></span>
+                <span>TELEMETRY ON</span>
+              </div>
+            </div>
+
+            <!-- Side Engagement Stack -->
+            <div class="reel-side-actions">
+              <button class="action-btn-circle" id="btn-like-reel" title="Like Reel">
+                <span style="font-size: 1.1rem;">❤️</span>
+                <span class="action-label-stat" id="stat-like-count">182K</span>
+              </button>
+              <button class="action-btn-circle" id="btn-save-reel" title="Save / Bookmark Reel">
+                <span style="font-size: 1.1rem;">🔖</span>
+                <span class="action-label-stat" id="stat-save-count">8.4K</span>
+              </button>
+              <button class="action-btn-circle" id="btn-loop-reel" title="Replay / Loop Reel">
+                <span style="font-size: 1.1rem;">🔁</span>
+                <span class="action-label-stat" id="stat-loop-count">2.8x</span>
+              </button>
+              <button class="action-btn-circle" id="btn-skip-next" title="Swipe to Next Reel">
+                <span style="font-size: 1.1rem;">⬇️</span>
+                <span class="action-label-stat">NEXT</span>
+              </button>
+            </div>
+
+            <!-- Bottom Reel Metadata -->
+            <div class="reel-bottom-info">
+              <div class="reel-creator-handle" id="reel-creator-display">
+                <span id="reel-handle-text">@CODEMEME_LORD</span>
+                <span style="color: var(--color-lime);">✓</span>
+              </div>
+              <p class="reel-title-display" id="reel-title-display">
+                NullPointerException at 3 AM: Why Java Devs Drink 6 Espressos
+              </p>
+              <div class="reel-tags-line" id="reel-tags-display">
+                #JAVA #PROGRAMMINGHUMOR #NULLPOINTER #CODINGLIFE
+              </div>
+              
+              <!-- Progress Bar -->
+              <div class="playback-progress-track">
+                <div class="playback-progress-fill" id="playback-progress-fill"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Section 3: Interactive Engagement Telemetry Controls -->
+        <div class="card" id="engagement-panel-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">02</span> ENGAGEMENT TELEMETRY MIXER</h2>
+            <span class="telemetry-chip" id="engagement-score-chip">INTENT: OPTIMAL</span>
+          </div>
+          <div class="card-body">
+            <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-muted); margin-bottom: 0.75rem; text-transform: uppercase;">
+              HIERARCHY: <strong>1. SAVE > 2. REPLAY > 3. SHARE > 4. WATCH % > 5. LIKE > 6. COMMENT</strong>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.85rem;">
+              <button class="btn btn-secondary btn-sm" id="toggle-save-btn">🔖 SAVED: <strong id="val-save-status" style="color: var(--color-lime);">YES</strong></button>
+              <button class="btn btn-secondary btn-sm" id="toggle-replay-btn">🔁 REPLAY: <strong id="val-replay-status" style="color: var(--color-lime);">2X</strong></button>
+              <button class="btn btn-secondary btn-sm" id="toggle-share-btn">↗️ SHARED: <strong id="val-share-status" style="color: var(--color-lime);">YES</strong></button>
+              <button class="btn btn-secondary btn-sm" id="toggle-like-btn">❤️ LIKED: <strong id="val-like-status" style="color: var(--color-lime);">YES</strong></button>
+            </div>
+
+            <div class="form-group">
+              <div style="display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.75rem;">
+                <label class="form-label" for="slider-watch-pct">RETENTION SPEED</label>
+                <strong id="label-watch-pct" style="color: var(--color-lime);">94%</strong>
+              </div>
+              <input type="range" id="slider-watch-pct" min="10" max="100" value="94" style="width: 100%; accent-color: var(--color-lime);" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Transcript Drawer -->
+        <div class="card" id="transcript-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">03</span> RADIO TRANSCRIPT</h2>
+            <button class="btn btn-secondary btn-sm" id="btn-toggle-play">
+              <span id="play-pause-icon">⏸️</span> <span id="play-pause-label">PAUSE</span>
+            </button>
+          </div>
+          <div class="card-body">
+            <p class="transcript-box" id="reel-transcript-text">
+              "Me at 11 PM: Just one small refactor. Me at 3:14 AM staring at 'java.lang.NullPointerException at com.app.service.UserService.processAuth(UserService.java:142)'..."
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ====================================================================
+           Column 2: AI Recommendation Hub — The Telemetry Terminal
+           ==================================================================== -->
+      <section class="column-section" id="rec-hub-column" aria-label="AI Recommendation Agent Output">
+
+        <!-- Banner for Compound Trap Mode -->
+        <div id="compound-trap-banner" style="display: none; padding: 0.9rem 1.25rem; background: rgba(210, 255, 0, 0.1); border: 1px solid var(--color-lime); border-radius: var(--radius-sm); font-size: 0.84rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <strong style="color: var(--color-lime); font-family: var(--font-display); text-transform: uppercase;">🪤 MULTI-REEL TRAP SECTOR RESOLVED</strong>
+            <button class="btn btn-secondary btn-sm" id="btn-reset-single-view">SINGLE LAP MODE</button>
+          </div>
+          <p style="margin-top: 0.35rem; color: var(--text-silver); font-size: 0.78rem; font-family: var(--font-mono);">
+            TRAJECTORY SYNTHESIZED: <em>JAVA MEME + SWE LIFESTYLE + INTERVIEW JOKE + LAPTOP REVIEW</em>.
+          </p>
+        </div>
+
+        <!-- The Structured Terminal Card for Exact Required Output -->
+        <div class="schema-terminal-card" id="schema-terminal-card">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-yellow"></span>
+              <span class="t-dot t-green"></span>
+            </div>
+            <div class="terminal-title">REQUIRED OUTPUT SPECIFICATION // PIT-WALL TELEMETRY</div>
+            <button class="btn btn-secondary btn-sm" id="btn-copy-schema-output" title="Copy exact required output to clipboard">
+              <span>📋</span> COPY SCHEMA
+            </button>
+          </div>
+
+          <div class="schema-content-grid" id="schema-fields-container">
+            
+            <!-- CURRENT REEL -->
+            <div class="schema-row">
+              <div class="schema-label"><span>📺</span> CURRENT REEL</div>
+              <div class="schema-value highlight-title" id="out-current-reel">
+                NullPointerException at 3 AM: Why Java Devs Drink 6 Espressos (@codememe_lord)
+              </div>
+            </div>
+
+            <!-- INTEREST DETECTED -->
+            <div class="schema-row">
+              <div class="schema-label"><span>🧠</span> INTEREST DETECTED</div>
+              <div class="schema-value" id="out-interest-detected" style="color: var(--color-lime); font-weight: 700;">
+                Java Backend Engineering & JVM Memory Architecture
+              </div>
+            </div>
+
+            <!-- WHY -->
+            <div class="schema-row">
+              <div class="schema-label"><span>🔍</span> WHY</div>
+              <div class="schema-value" id="out-why-evidence">
+                The student watched 'NullPointerException at 3 AM: Why Java Devs Drink 6 Espressos' with high completion (94%) and repeat loops, finding humor in 3 AM runtime NullPointerExceptions. This engagement reflects a developer grappling with production runtime behavior and memory references rather than a beginner needing basic syntax.
+              </div>
+            </div>
+
+            <!-- RECOMMENDED TECH REEL -->
+            <div class="schema-row">
+              <div class="schema-label"><span>🎯</span> RECOMMENDED TECH REEL</div>
+              <div class="schema-value highlight-title" id="out-recommended-reel" style="color: #ffffff;">
+                JVM Memory Internals Explained: Why Your Spring Boot Microservice OutOfMemory Crashes
+              </div>
+            </div>
+
+            <!-- CATEGORY -->
+            <div class="schema-row">
+              <div class="schema-label"><span>🏷️</span> CATEGORY</div>
+              <div class="schema-value" id="out-category">
+                <span class="category-badge cat-Java" id="badge-category-pill">Java</span>
+              </div>
+            </div>
+
+            <!-- WHY THIS RECOMMENDATION -->
+            <div class="schema-row">
+              <div class="schema-label"><span>💡</span> WHY THIS RECOMMENDATION</div>
+              <div class="schema-value" id="out-why-recommendation">
+                Instead of recommending generic Java while-loops or another meme, this recommendation elevates the student to understanding JVM memory lifecycle (Eden, Survivor, Tenured spaces) and garbage collection profiling, directly resolving the root cause of runtime crashes.
+              </div>
+            </div>
+
+            <!-- DIFFICULTY -->
+            <div class="schema-row">
+              <div class="schema-label"><span>📈</span> DIFFICULTY</div>
+              <div class="schema-value" id="out-difficulty">
+                <span class="diff-badge diff-Intermediate" id="badge-difficulty-pill">● INTERMEDIATE</span>
+              </div>
+            </div>
+
+            <!-- CONFIDENCE -->
+            <div class="schema-row">
+              <div class="schema-label"><span>🛡️</span> CONFIDENCE</div>
+              <div class="schema-value" id="out-confidence">
+                <span class="conf-badge conf-High" id="badge-confidence-pill">✓ HIGH</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Recommended Tech Reel Feature Card -->
+        <article class="rec-video-card" id="rec-video-feature-card">
+          <div class="rec-video-preview">
+            <div class="rec-video-thumb" id="rec-thumb-icon">☕</div>
+            <div class="rec-video-details">
+              <span class="category-badge cat-Java" id="rec-card-category-badge" style="margin-bottom: 0.35rem;">JAVA</span>
+              <h3 class="rec-video-title" id="rec-card-title">
+                JVM Memory Internals Explained: Why Your Spring Boot Microservice OutOfMemory Crashes
+              </h3>
+              <div class="rec-video-meta">
+                <span id="rec-card-creator">@jvm_internals</span>
+                <span>⏱️ <span id="rec-card-duration">0:55</span></span>
+                <span>⭐ QUALITY: <strong id="rec-card-quality" style="color: var(--color-lime);">9.6 / 10</strong></span>
+              </div>
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid var(--border-carbon); padding-top: 0.75rem;">
+            <div style="font-family: var(--font-mono); font-size: 0.76rem; font-weight: 800; color: var(--color-lime); text-transform: uppercase; margin-bottom: 0.45rem;">
+              🔑 APEX PEDAGOGICAL TAKEAWAYS
+            </div>
+            <ul class="takeaway-list" id="rec-takeaways-list">
+              <li>Eden, Survivor & Tenured heap memory lifecycle</li>
+              <li>ZGC vs G1GC low-latency garbage collection triggers</li>
+              <li>Detecting unclosed threadlocals and JDBC connection leaks</li>
+            </ul>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- ====================================================================
+           Column 3: Trap Defense & Telemetry HUD
+           ==================================================================== -->
+      <aside class="column-section column-telemetry" id="telemetry-column" aria-label="Trap Defense & Analytics">
+
+        <!-- Built-in Trap Comparison Card -->
+        <div class="card trap-comparison-card" id="trap-defense-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">04</span> TRAP DEFENSE & SECTOR SPLIT</h2>
+            <span class="telemetry-chip" style="color: var(--color-papaya);">TRAP SHIELD ACTIVE</span>
+          </div>
+          <div class="card-body">
+            <p style="font-size: 0.8rem; color: var(--text-silver); line-height: 1.45;">
+              <strong>THE BUILT-IN TRAP:</strong> Naive systems match surface words (e.g. <em>"Java"</em>) and push beginner loops or hype clickbait. The Agent extracts compound engineering intent.
+            </p>
+
+            <div class="comparison-split-grid">
+              <!-- Naive Keyword System -->
+              <div class="comparison-pane pane-naive">
+                <div class="pane-header">
+                  <span>❌</span> NAIVE KEYWORD (DNF)
+                </div>
+                <div class="pane-rec-title" id="naive-rec-title">
+                  Java For Complete Beginners: Lesson 1 - What is System.out.println()?
+                </div>
+                <div class="pane-critique" id="naive-rec-flaw">
+                  TRAP TRIGGERED: Superficial keyword match on 'Java'. Mistook a 3 AM debugging meme for an introductory syntax tutorial.
+                </div>
+              </div>
+
+              <!-- Deep AI Agent -->
+              <div class="comparison-pane pane-agent">
+                <div class="pane-header">
+                  <span>✅</span> APEX AI AGENT (POLE)
+                </div>
+                <div class="pane-rec-title" id="agent-rec-title">
+                  JVM Memory Internals Explained (Garbage Collection & Profiling)
+                </div>
+                <div class="pane-critique" id="agent-rec-praise">
+                  SUCCESS: Inferred 'Java Backend Engineering' and selected high-yield Java engineering content.
+                </div>
+              </div>
+            </div>
+
+            <!-- Run 4-Reel Composite Trap Test -->
+            <button class="btn btn-primary" id="btn-run-trap-benchmark" style="width: 100%; margin-top: 1rem;">
+              <span>⚡</span> RUN 4-REEL TRAP BENCHMARK (JAVA + SWE + DSA + HARDWARE)
+            </button>
+          </div>
+        </div>
+
+        <!-- Anti-Hype Scorecard & Tachometer -->
+        <div class="card" id="anti-hype-meter-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">05</span> QUALITY & ANTI-HYPE TACHOMETER</h2>
+            <span class="telemetry-chip" style="color: var(--color-lime);">0% HYPE</span>
+          </div>
+          <div class="card-body">
+            <div class="hype-meter-container">
+              <div class="meter-row">
+                <div class="meter-header">
+                  <span>PEDAGOGICAL YIELD</span>
+                  <span id="meter-val-pedagogical" style="color: var(--color-lime);">9.6 / 10</span>
+                </div>
+                <div class="meter-bar-track">
+                  <div class="meter-bar-fill fill-pedagogical" id="meter-fill-pedagogical" style="width: 96%;"></div>
+                </div>
+              </div>
+
+              <div class="meter-row">
+                <div class="meter-header">
+                  <span>HYPE PENALTY</span>
+                  <span id="meter-val-hype" style="color: var(--color-rose);">0.00s (CLEAN)</span>
+                </div>
+                <div class="meter-bar-track">
+                  <div class="meter-bar-fill fill-hype" id="meter-fill-hype" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 0.95rem; padding: 0.75rem; background-color: #000000; border: 1px solid var(--border-carbon); font-size: 0.76rem;">
+              <strong style="color: var(--color-rose); font-family: var(--font-mono); text-transform: uppercase;">🚫 PRUNED HYPE CANDIDATE:</strong>
+              <div id="pruned-example-text" style="color: var(--text-muted); margin-top: 0.25rem; font-family: var(--font-mono);">
+                "10 AI Tools that Will Make You a Millionaire in 24 Hours Without Coding" (Pruned: zero engineering depth).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Latent Interest Circuit Map -->
+        <div class="card" id="ontology-flow-card">
+          <div class="card-header">
+            <h2 class="card-title"><span class="race-num">06</span> LATENT INTEREST CIRCUIT</h2>
+          </div>
+          <div class="card-body">
+            <div class="ontology-path-flow">
+              <div class="ontology-step">
+                <div class="step-icon" style="background-color: var(--color-papaya); color: #000;">S1</div>
+                <div>
+                  <div style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase;">SURFACE STINT</div>
+                  <strong id="ont-step-1" style="color: var(--text-white);">Java NullPointerException Meme</strong>
+                </div>
+              </div>
+              <div class="step-arrow">↓</div>
+              <div class="ontology-step">
+                <div class="step-icon" style="background-color: var(--color-cyan); color: #000;">S2</div>
+                <div>
+                  <div style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase;">INFERRED CORE NEED</div>
+                  <strong id="ont-step-2" style="color: var(--color-cyan);">JVM Memory Lifecycle & Defensive Architecture</strong>
+                </div>
+              </div>
+              <div class="step-arrow">↓</div>
+              <div class="ontology-step">
+                <div class="step-icon" style="background-color: var(--color-lime); color: #000;">S3</div>
+                <div>
+                  <div style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase;">HIGH-YIELD PEDAGOGICAL APEX</div>
+                  <strong id="ont-step-3" style="color: var(--color-lime);">JVM Memory Internals & OutOfMemory Diagnostics</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Modal: Custom Reel Sandbox -->
+  <div class="modal-overlay" id="custom-sandbox-modal" role="dialog" aria-modal="true" aria-labelledby="sandbox-modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 class="modal-title" id="sandbox-modal-title">⚡ CUSTOM REEL TELEMETRY SANDBOX</h2>
+        <button class="btn btn-secondary btn-sm" id="btn-close-sandbox">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="font-size: 0.82rem; color: var(--text-silver);">
+          Input any video transcript and tags to test the AI Agent's latent interest inference and anti-hype recommendation logic.
+        </p>
+
+        <form id="custom-reel-form">
+          <div class="form-group">
+            <label class="form-label" for="custom-title-input">REEL TITLE / HOOK</label>
+            <input class="form-input" id="custom-title-input" required placeholder="e.g. When the senior dev deletes 2,000 lines of legacy code in PR review" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="custom-creator-input">CREATOR HANDLE</label>
+            <input class="form-input" id="custom-creator-input" placeholder="@custom_creator" value="@student_explorer" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="custom-transcript-input">RADIO TRANSCRIPT</label>
+            <textarea class="form-textarea" id="custom-transcript-input" required placeholder="Paste full spoken transcript or description here..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="custom-tags-input">TAGS (COMMA SEPARATED)</label>
+            <input class="form-input" id="custom-tags-input" placeholder="#refactor, #git, #codequality, #softwareengineering" />
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+            <div class="form-group">
+              <label class="form-label" for="custom-watch-input">RETENTION RATE (%)</label>
+              <input type="number" class="form-input" id="custom-watch-input" value="95" min="10" max="300" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="custom-interaction-select">USER SIGNAL</label>
+              <select class="form-select" id="custom-interaction-select">
+                <option value="saved">Saved / Bookmarked (Highest Intent Weight)</option>
+                <option value="liked">Liked & Replayed</option>
+                <option value="watched">Watched full duration</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 0.75rem;">
+            <button type="button" class="btn btn-secondary" id="btn-cancel-sandbox">CANCEL</button>
+            <button type="submit" class="btn btn-primary" id="btn-run-sandbox">
+              <span>⚡</span> INFER & RECOMMEND
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Benchmark Evaluation Matrix -->
+  <div class="modal-overlay" id="benchmark-matrix-modal" role="dialog" aria-modal="true" aria-labelledby="benchmark-modal-title">
+    <div class="modal-box" style="max-width: 1050px;">
+      <div class="modal-header">
+        <h2 class="modal-title" id="benchmark-modal-title">📊 8-STINT BENCHMARK MATRIX & TRAP VALIDATION</h2>
+        <button class="btn btn-secondary btn-sm" id="btn-close-benchmark">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
+          <p style="font-size: 0.82rem; color: var(--text-silver);">
+            Evaluates the Agent against all 8 realistic sample reels covering entertainment, gaming, coding, AI, gadgets, career, memes, and tech news.
+          </p>
+          <button class="btn btn-accent btn-sm" id="btn-export-markdown-report">
+            <span>📥</span> EXPORT MARKDOWN REPORT
+          </button>
+        </div>
+
+        <div class="benchmark-table-wrapper">
+          <table class="benchmark-table" id="benchmark-table">
+            <thead>
+              <tr>
+                <th>STINT</th>
+                <th>CURRENT INPUT REEL</th>
+                <th>INFERRED LATENT INTEREST</th>
+                <th>RECOMMENDED TECH REEL</th>
+                <th>CATEGORY</th>
+                <th>DIFFICULTY</th>
+                <th>CONFIDENCE</th>
+                <th>TRAP DEFENSE</th>
+              </tr>
+            </thead>
+            <tbody id="benchmark-table-body">
+              <!-- Populated via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- App Application Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
